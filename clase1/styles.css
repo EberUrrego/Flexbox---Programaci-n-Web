@@ -1,0 +1,86 @@
+Fondo {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    margin-top: 40px
+    
+  }
+  
+  .CajaPrincipal {
+    
+    display: flex;
+    width: 500px;
+    height: 500px;
+    background: gray;
+    padding: 10px;    
+    flex-direction: column; 
+    gap: 10px;
+    border: 1px solid black;
+    border-radius: 25px;
+
+  }  
+  
+  .PrimeraCaja {
+
+    flex: 0.40;
+    background: yellow; 
+    border: 1px solid black;
+    border-radius: 25px;
+
+  }  
+  
+  .SegundaParte {
+
+    flex: 1;
+    display: flex; 
+    gap: 10px;
+    
+  }
+  
+  
+  .TerceraParte {
+
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+  }  
+  
+  .SegundaCaja {
+
+    flex: 1; 
+    background: blue;
+    border: 1px solid black;
+    border-radius: 25px;
+
+  }  
+  
+  .CuartaParte {
+
+    flex: 1;
+    display: flex;
+    gap: 10px;
+
+  }
+  
+  .CuartaCaja, .QuintaCaja {
+
+    flex: 1;
+    background: white;
+    border: 1px solid black;
+    border-radius: 25px;
+
+  }  
+  
+  .SextaCaja {
+
+    flex: 1;
+    background: red;
+    border: 1px solid black;
+    border-radius: 25px;
+
+  }
+  
